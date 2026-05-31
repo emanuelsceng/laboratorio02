@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Lab02",
+			"Path": "D:\\verano\\Laboratorio02-master\\Source\\Lab02.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "Lab02Editor",
+			"Path": "D:\\verano\\Laboratorio02-master\\Source\\Lab02Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

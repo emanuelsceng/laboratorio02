@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\verano\\Laboratorio02-master\\Source\\Lab02\\Lab02.Build.cs",
+		"D:\\verano\\Laboratorio02-master\\Source\\Lab02.Target.cs",
+		"D:\\verano\\Laboratorio02-master\\Source\\Lab02Editor.Target.cs"
+	],
+	"EngineVersion": "4.27.2"
+}
